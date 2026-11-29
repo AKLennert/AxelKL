@@ -146,7 +146,7 @@ export const projects = [
       "GitHub repo, wrote 179 of 308 commits and built most of the React " +
       "front-end. I scored 89% for my contributions, the top mark in the class.",
     stack: "React · Material UI · Express · PostgreSQL",
-    thumbLabel: "Pluto · Lead developer",
+    thumb: "/projects/pluto.webp",
   },
   {
     title: "The Study Ledger",
@@ -176,6 +176,6 @@ export const projects = [
       "TypeScript with a seeded RNG, so a Cloud Function can replay every " +
       "run to verify leaderboard scores. Engine logic has 100% test coverage.",
     stack: "TypeScript · React · Zustand · Firebase · Vitest",
-    thumbLabel: "Dice & Dust · In development",
+    thumb: "/projects/dice-dust.webp",
   },
 ];
