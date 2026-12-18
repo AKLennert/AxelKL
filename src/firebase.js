@@ -1,13 +1,14 @@
-// Web config for the axelkl-cv Firebase project. These values are public by
-// design: access is controlled by Firebase security rules, not by this key.
+// Web config for the axelkl-cv Firebase project, read from VITE_FIREBASE_*
+// variables (.env.local; see .env.example). Vite inlines these at build time,
+// so the key still ships in the bundle: restrict it in the Google Cloud console.
 const firebaseConfig = {
-  apiKey: "AIzaSyDUwueK4sa5WiMxCrukrTTXFzLFRNzIXsI",
-  authDomain: "axelkl-cv.firebaseapp.com",
-  projectId: "axelkl-cv",
-  storageBucket: "axelkl-cv.firebasestorage.app",
-  messagingSenderId: "6761695925",
-  appId: "1:6761695925:web:aaff77b0f5dd9535304cfc",
-  measurementId: "G-DWPC06XJJ3",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 };
 
 // Firebase is loaded lazily, and only in production builds with a
